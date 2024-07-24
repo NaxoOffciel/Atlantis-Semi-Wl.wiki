@@ -1,4 +1,4 @@
-Règlement! 
+# Règlement! 
 _merci de bien le respecter afin d'avoir un bon déroulement sur le serveur._
 
 📍​ 1. Respect: Respectez tous les membres. Aucune insulte ou harcèlement ne sera toléré.
